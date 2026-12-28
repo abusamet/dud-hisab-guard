@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dud-hisab-guard"
+version = "0.1.0"
+description = "Offline milk-collection hisab audit for Bangladesh: fat-based rate chart, farmer balances, advances, plant shrinkage"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "dairy", "milk-collection", "audit", "cli"]
+
+[project.scripts]
+dud-hisab-guard = "dud_hisab_guard.cli:main"
+
+[tool.setuptools]
+packages = ["dud_hisab_guard"]
