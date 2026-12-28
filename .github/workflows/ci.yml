@@ -1,0 +1,27 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile
+        run: python -m compileall -q dud_hisab_guard tests
+      - name: Install test runner
+        run: pip install pytest
+      - name: Tests
+        run: python -m pytest -q
+      - name: Example audit smoke test
+        run: >-
+          python -m dud_hisab_guard audit --farmers examples/farmers.csv
+          --collections examples/collections.csv --payments examples/payments.csv
+          --dispatches examples/dispatches.csv --as-of 2026-12-21 --no-drafts
