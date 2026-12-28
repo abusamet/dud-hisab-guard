@@ -1,0 +1,7 @@
+collection_id,date,shift,farmer_id,litres,fat_pct,snf_pct,rate_per_litre,amount_recorded,status,can_id
+C001,2026-12-20,morning,F01,10,4.0,8.5,50.00,500.00,accepted,CAN-1
+C002,2026-12-20,evening,F01,8,4.2,8.6,52.20,417.60,accepted,CAN-1
+C003,2026-12-20,morning,F02,12,3.4,7.8,43.40,520.80,accepted,CAN-2
+C004,2026-12-20,morning,F03,6,4.5,8.8,55.50,333.00,rejected,CAN-3
+C005,2026-12-21,morning,F01,10,4.0,8.5,50.00,450.00,accepted,CAN-1
+C006,2026-12-21,morning,F02,11,4.1,8.4,51.10,562.10,accepted,CAN-2

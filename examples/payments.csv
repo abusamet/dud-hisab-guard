@@ -1,0 +1,4 @@
+payment_id,date,farmer_id,kind,amount,method,reference
+P001,2026-12-21,F01,payment,900,cash,RCPT-101
+P002,2026-12-21,F02,advance,600,bkash,TXN-FICTIONAL-1
+P003,2026-12-21,F02,feed_deduction,100,cash,FEED-7
